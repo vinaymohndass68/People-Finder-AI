@@ -1,0 +1,5 @@
+{
+  "name": "People Finder AI",
+  "description": "An intelligent search application that uses AI to find people based on their name, location, and other specific details. Enter the criteria, and the AI will provide a list of matching individuals.",
+  "requestFramePermissions": []
+}
